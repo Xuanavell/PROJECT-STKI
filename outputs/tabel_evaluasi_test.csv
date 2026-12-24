@@ -1,0 +1,4 @@
+ID,Metode,LabelGrafik,Konfigurasi,VocabSize,AvgQueryMs,P@5,P@10,MAP@10,MRR,nDCG@10
+E0,TF,Baseline TF,TF + Cosine (Minimal: lowercase + tokenisasi),35893,2.27,0.3912,0.3489,0.5372,0.6118,0.6614
+E3,TF-IDF,TF-IDF Terbaik (E3),TF-IDF + Stopword + Porter Stemming,25151,1.663,0.7546,0.704,0.824,0.9009,0.8971
+E11,BM25,BM25 Terbaik (E11),"BM25 (k1=1.5, b=0.5)",12726,0.328,0.7847,0.7395,0.8425,0.9059,0.9051
