@@ -258,7 +258,7 @@ def render_tab_search() -> None:
         top_k = st.slider("Jumlah Hasil (Top-K)", min_value=3, max_value=15, value=5)
         show_compare = st.checkbox(
             "Tampilkan perbandingan Top-5 (TF vs TF-IDF vs BM25)",
-            value=True,
+            value=False,
         )
 
     with col_main:

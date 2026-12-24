@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Folder hasil ekstrak 20 Newsgroups (~19.000 file) tidak perlu masuk Git;
+# kode cukup membaca 1 file arsip data/20news-bydate.tar.gz
+data/20news-bydate-train/
+data/20news-bydate-test/
+
+# File sementara
+~$*.docx
+.DS_Store
+Thumbs.db
